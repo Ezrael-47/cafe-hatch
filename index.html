@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe5">
+  <title>کافه هاچ | منو</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="کافه هاچ">
+      <span class="brand-icon" aria-hidden="true">ه</span>
+      <span class="brand-name">کافه هاچ</span>
+    </a>
+
+    <a class="header-link" href="#menu">منوی کافه <span aria-hidden="true">↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">قهوه، گفت‌وگو، حالِ خوب</p>
+        <h1 id="hero-title">یک مکثِ کوچک،<br><span>یک حالِ بهتر.</span></h1>
+        <p class="hero-description">
+          منوی کافه هاچ را ببینید؛ چیزی برای نوشیدن، چشیدن و کمی بیشتر ماندن.
+        </p>
+        <a class="primary-button" href="#menu">دیدن منو <span aria-hidden="true">←</span></a>
+      </div>
+
+      <aside class="hero-note" aria-label="پیشنهاد امروز">
+        <span class="note-star" aria-hidden="true">✳</span>
+        <p class="note-label">پیشنهاد هاچ</p>
+        <h2>لاتهٔ کارامل</h2>
+        <p>یک انتخاب نرم و شیرین برای شروع روز.</p>
+        <span class="note-price">190T</span>
+      </aside>
+
+      <span class="hero-decoration decoration-one" aria-hidden="true">ه</span>
+      <span class="hero-decoration decoration-two" aria-hidden="true">✳</span>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">از منوی ما</p>
+          <h2 id="menu-title">انتخابِ امروزت</h2>
+        </div>
+        <p class="menu-caption">تازه آماده می‌کنیم، با حوصله سرو می‌کنیم.</p>
+      </div>
+
+      <div class="menu-controls">
+        <div class="category-list" role="group" aria-label="فیلتر دسته‌بندی">
+          <button class="category-button is-active" type="button" data-category="all" aria-pressed="true">همه</button>
+          <button class="category-button" type="button" data-category="coffee" aria-pressed="false">قهوه</button>
+          <button class="category-button" type="button" data-category="cold" aria-pressed="false">نوشیدنی سرد</button>
+          <button class="category-button" type="button" data-category="tea" aria-pressed="false">چای و ماچا</button>
+          <button class="category-button" type="button" data-category="food" aria-pressed="false">خوراکی</button>
+        </div>
+
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="جست‌وجو در منو..." autocomplete="off">
+          <button class="clear-search" id="clear-search" type="button" aria-label="پاک کردن جست‌وجو" hidden>×</button>
+        </label>
+      </div>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="menu-grid" id="menu-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>چیزی پیدا نشد؛ نام دیگری را امتحان کنید.</p>
+    </section>
+
+    <section class="offer-banner" aria-label="پیشنهاد ویژه">
+      <span class="offer-mark" aria-hidden="true">ه</span>
+      <div>
+        <p class="eyebrow">یه چیز خوشمزه کنارش</p>
+        <h2>نوشیدنی‌ات را با یک خوراکی همراه کن.</h2>
+      </div>
+      <a href="#menu">انتخاب از منو <span aria-hidden="true">←</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#">کافه هاچ <span aria-hidden="true"></span></a>
+    <p>یک جای کوچک برای حالِ خوب.</p>
+    <a href="#menu">بازگشت به منو ↑</a>
+  </footer>
+</body>
+</html>
